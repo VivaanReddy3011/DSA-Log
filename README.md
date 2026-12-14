@@ -135,14 +135,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0513-find-bottom-left-tree-value](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0513-find-bottom-left-tree-value) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0513-find-bottom-left-tree-value](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0513-find-bottom-left-tree-value) |
 ## Binary Tree
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0513-find-bottom-left-tree-value](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0513-find-bottom-left-tree-value) |
 ## Hash Table
 |  |
 | ------- |
@@ -183,4 +186,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0518-coin-change-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0513-find-bottom-left-tree-value](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0513-find-bottom-left-tree-value) |
 <!---LeetCode Topics End-->

@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2443-sum-of-number-and-its-reverse](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2578-split-with-minimum-sum](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2578-split-with-minimum-sum) |
 | [3099-harshad-number](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3099-harshad-number) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3360-stone-removal-game) |
 | [3516-find-closest-person](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3516-find-closest-person) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3726-remove-zeros-in-decimal-representation) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/VivaanReddy3011/DSA-Log/tree/master/1929-concatenation-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3360-stone-removal-game) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3726-remove-zeros-in-decimal-representation) |
 ## Enumeration
@@ -203,4 +205,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0209-minimum-size-subarray-sum) |
+## Game Theory
+|  |
+| ------- |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3222-find-the-winning-player-in-coin-game) |
 <!---LeetCode Topics End-->

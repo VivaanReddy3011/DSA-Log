@@ -1,47 +1,29 @@
-/**
- * Definition for singly-linked list.
- * struct ListNode {
- *     int val;
- *     ListNode *next;
- *     ListNode() : val(0), next(nullptr) {}
- *     ListNode(int x) : val(x), next(nullptr) {}
- *     ListNode(int x, ListNode *next) : val(x), next(next) {}
- * };
- */
 class Solution 
 {
 public:
     ListNode* deleteDuplicates(ListNode* head) 
     {
-        ListNode* t=head;
-
-        unordered_set<int> s;
-        while(t && t->next!=nullptr)
+        while(head && head->next && head->val == head->next->val)
         {
-            if(t->val==t->next->val)
-            {
-                s.insert(t->val);
-            }
-            t=t->next;   
+            int v=head->val;
+            
+            while(head && head->val==v)
+                head=head->next;
         }
-    
-        t=head;
-        while(t && t->next!=nullptr)
+
+        ListNode* t=head;
+        while(t && t->next && t->next->next)
         {
-            if(s.count(t->next->val))
+            if(t->next->val==t->next->next->val)
             {
-                ListNode* tt=t->next->next;
-                t->next=tt;
+                int v=t->next->val;
+                while(t->next && t->next->val==v)
+                    t->next=t->next->next;
             }
             else
                 t=t->next;
         }
-
-        t=head;
-        if(t && s.count(t->val))
-        {
-            head=t->next;
-        }
+    
         return head;
     }
 };

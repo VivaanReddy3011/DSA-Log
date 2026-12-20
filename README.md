@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0316-remove-duplicate-letters](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0316-remove-duplicate-letters) |
 | [0392-is-subsequence](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0392-is-subsequence) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/VivaanReddy3011/DSA-Log/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/VivaanReddy3011/DSA-Log/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -27,12 +28,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0316-remove-duplicate-letters](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0739-daily-temperatures) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/VivaanReddy3011/DSA-Log/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Greedy
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0055-jump-game) |
+| [0316-remove-duplicate-letters](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0316-remove-duplicate-letters) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/VivaanReddy3011/DSA-Log/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2126-destroying-asteroids](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2126-destroying-asteroids) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -222,5 +225,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0316-remove-duplicate-letters](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->

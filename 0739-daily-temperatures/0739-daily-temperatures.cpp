@@ -9,8 +9,7 @@ public:
 
         for(int i=0;i<n;i++)
         {
-            int t=temperatures[i];
-            while(!s.empty() && temperatures[s.top()]<t)
+            while(!s.empty() && temperatures[s.top()]<temperatures[i])
             {
                 v[s.top()]=i-s.top();
                 s.pop();

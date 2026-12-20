@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0739-daily-temperatures](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0739-daily-temperatures) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/VivaanReddy3011/DSA-Log/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Greedy
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0485-max-consecutive-ones) |
 | [0518-coin-change-ii](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0518-coin-change-ii) |
 | [0661-image-smoother](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0661-image-smoother) |
+| [0739-daily-temperatures](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0739-daily-temperatures) |
 | [0766-toeplitz-matrix](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0766-toeplitz-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/VivaanReddy3011/DSA-Log/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1470-shuffle-the-array](https://github.com/VivaanReddy3011/DSA-Log/tree/master/1470-shuffle-the-array) |
@@ -217,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3222-find-the-winning-player-in-coin-game) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->

@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/VivaanReddy3011/DSA-Log/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/VivaanReddy3011/DSA-Log/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2126-destroying-asteroids](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2126-destroying-asteroids) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2578-split-with-minimum-sum](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2578-split-with-minimum-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Bracket Sequences
 |  |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2126-destroying-asteroids](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2126-destroying-asteroids) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2578-split-with-minimum-sum](https://github.com/VivaanReddy3011/DSA-Log/tree/master/2578-split-with-minimum-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Binary Search
 |  |
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0347-top-k-frequent-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -189,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/VivaanReddy3011/DSA-Log/tree/master/0347-top-k-frequent-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VivaanReddy3011/DSA-Log/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quickselect
 |  |
 | ------- |
